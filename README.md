@@ -150,6 +150,20 @@ Currently exploring:
 * ⚔️ Offensive Security
 * 🚀 DevSecOps
 
+ ## 🚀 Open-Source Contributions
+
+### Freefall
+Contributed to the Freefall open-source project by identifying,
+reporting, and testing a Windows 11 application-detection issue.
+
+- Reported: [Issue #1240](https://github.com/walidboulanouar/freefall/issues/1240)
+- Tested Freefall v0.2.0 and v0.3.0.
+- Investigated Notepad window detection in Private Mode.
+- Shared reproduction steps and testing results with maintainers.
+- Acknowledged in the Freefall v0.3.0 release notes.
+
+🔗 [View Freefall Repository](https://github.com/walidboulanouar/freefall)
+
  📜 Certifications
 
 > Certifications will be added here as I complete them.
