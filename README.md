@@ -178,9 +178,6 @@ I'm currently exploring opportunities in:
 * 🌐 Network Security
 * 🔎 Vulnerability Assessment
 * 🚀 DevSecOps
-
-   📈 My Goal  DEVSECOPS
-
 > Learn → Practice → Build → Improve
 
 I'm still learning and building my foundation in both **coding and cybersecurity**. My goal is to continuously improve through projects, coding challenges, labs, and real-world learning.
