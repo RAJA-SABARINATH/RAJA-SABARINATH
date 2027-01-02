@@ -100,7 +100,13 @@ The following are the organisations you identified for this section. Add the dir
 - **CVE-2026-115335:** reported through Bugcrowd; your report was accepted for remediation. Researcher handle: `rajasabarinath66721`.
 
 ## 📊 GitHub Stats
+## 🚀 GitHub Space Shooter
 
+<div align="center">
+
+![GitHub Space Shooter](space-shooter.gif)
+
+</div>
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=RAJA-SABARINATH&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
