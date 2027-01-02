@@ -1,33 +1,10 @@
-
 ## Building in public
 
 ## The visual system
 
 This profile combines GitSkins animated visuals with my cybersecurity journey, projects, and open-source contributions.
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/highlights?username=RAJA-SABARINATH&theme=satan&items=Cybersecurity::Penetration%20testing%20and%20security%20research|Bug%20bounty::Responsible%20vulnerability%20discovery|Open%20source::Building%20and%20contributing" width="100%" alt="Cybersecurity, bug bounty, and open-source highlights" />
-</p>
-
-<div align="center">
-
-# `RAJA SABARINATH`
-
-**B.Tech CSE Student · Cybersecurity Researcher · Open-Source Contributor**
-
-[![GitHub](https://img.shields.io/badge/GitHub-RAJA--SABARINATH-181717?style=for-the-badge&logo=github)](https://github.com/RAJA-SABARINATH)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/raja-sabarinath)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajasabarinath9@gmail.com)
-
-`> whoami`
-
-`> Sabarinath | CSE @ Lendi Institute of Engineering and Technology`
-
-`> Interests: Cybersecurity · Penetration Testing · Bug Bounty · AI`
-
-</div>
-
----
+[Cybersecurity, bug bounty, and open-source highlights](https://camo.githubusercontent.com/61f3626a27cc751f18683247c7b2b8669d4dfdec7066aa0881b5775eeb989fd6/68747470733a2f2f7777772e676974736b696e732e636f6d2f6170692f73656374696f6e2f686967686c69676874733f757365726e616d653d52414a412d5341424152494e415448267468656d653d736174616e266974656d733d437962657273656375726974793a3a50656e6574726174696f6e25323074657374696e67253230616e64253230736563757269747925323072657365617263687c427567253230626f756e74793a3a526573706f6e7369626c6525323076756c6e65726162696c697479253230646973636f766572797c4f70656e253230736f757263653a3a4275696c64696e67253230616e64253230636f6e747269627574696e67)
 
 ## 👨‍💻 About Me
 
