@@ -1,17 +1,25 @@
 
-## Building in public
+<!-- Profile README for RAJA-SABARINATH -->
 
-## The visual system
+<div align="center">
 
-This profile features a live animated visualization of my GitHub contributions, automatically refreshed through GitHub Actions.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=SABARINATH;Cybersecurity+%7C+Networking+%7C+Open+Source;Learn.+Practice.+Build.+Improve" alt="Typing introduction" />
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RAJA-SABARINATH/RAJA-SABARINATH/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RAJA-SABARINATH/RAJA-SABARINATH/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/RAJA-SABARINATH/RAJA-SABARINATH/output/github-contribution-grid-snake.svg" width="100%" alt="Live animated GitHub contribution graph" />
-  </picture>
-</p>
+  **B.Tech Computer Science Engineering Student**
+
+  Cybersecurity Learner • Open-Source Contributor • Developer
+
+  <a href="https://github.com/RAJA-SABARINATH">
+    <img src="https://img.shields.io/badge/GitHub-RAJA--SABARINATH-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/raja-sabarinath">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:rajasabarinath9@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+
+</div>
 
 ## 👨‍💻 About Me
 
