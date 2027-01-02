@@ -1,20 +1,26 @@
-<div align="center">
+## Building in public
 
+<div align="center">
 
 # `RAJA SABARINATH`
 
 **B.Tech CSE Student · Cybersecurity Researcher · Open-Source Contributor**
+
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=header_image&utm_content=raja-sabarinath">
+  <img src="https://www.gitskins.com/api/section/hero?username=raja-sabarinath&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F251114264%3Fv%3D4" alt="Raja Sabarinath GitSkins banner" />
+</a>
 
 [![GitHub](https://img.shields.io/badge/GitHub-RAJA--SABARINATH-181717?style=for-the-badge&logo=github)](https://github.com/RAJA-SABARINATH)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/raja-sabarinath)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajasabarinath9@gmail.com)
 
 `> whoami`
+
 `> Sabarinath | CSE @ Lendi Institute of Engineering and Technology`
+
 `> Interests: Cybersecurity · Penetration Testing · Bug Bounty · AI`
 
 </div>
-
 ---
 
 ## 👨‍💻 About Me
