@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="pixel-avatar.png" width="220" alt="Pixel-art portrait of Sabarinath"/>
 
 # `RAJA SABARINATH`
 
