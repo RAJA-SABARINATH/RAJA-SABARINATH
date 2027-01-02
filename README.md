@@ -115,15 +115,6 @@ I'm a Computer Science Engineering student building practical experience in cybe
 
 </div>
 
-## 🔭 Current Focus
-
-- Web application security and vulnerability research
-- Network and system security
-- Security automation with Python
-- AI for cybersecurity
-- Java and campus placement preparation
-- Open-source contributions
-
 ## 🤝 Connect
 
 - GitHub: [@RAJA-SABARINATH](https://github.com/RAJA-SABARINATH)
@@ -132,6 +123,6 @@ I'm a Computer Science Engineering student building practical experience in cybe
 
 <div align="center">
 
-`Learn > Hack > Build > Contribute > Repeat`
+"Learn > Hack > Build > Contribute > Repeat"
 
 </div>
