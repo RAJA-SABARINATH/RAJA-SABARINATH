@@ -107,15 +107,12 @@ The following are the organisations you identified for this section. Add the dir
 ![GitHub Space Shooter](space-shooter.gif)
 
 </div>
-<div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=RAJA-SABARINATH&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RAJA-SABARINATH&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+<div align="center">
 
 <img src="https://streak-stats.demolab.com?user=RAJA-SABARINATH&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
 </div>
-
 ## 🔭 Current Focus
 
 - Web application security and vulnerability research
