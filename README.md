@@ -1,11 +1,9 @@
 ## Building in public
 
 ## The visual system
-
-This profile combines GitSkins animated visuals with my cybersecurity journey, projects, and open-source contributions.
-
-[Cybersecurity, bug bounty, and open-source highlights](https://camo.githubusercontent.com/61f3626a27cc751f18683247c7b2b8669d4dfdec7066aa0881b5775eeb989fd6/68747470733a2f2f7777772e676974736b696e732e636f6d2f6170692f73656374696f6e2f686967686c69676874733f757365726e616d653d52414a412d5341424152494e415448267468656d653d736174616e266974656d733d437962657273656375726974793a3a50656e6574726174696f6e25323074657374696e67253230616e64253230736563757269747925323072657365617263687c427567253230626f756e74793a3a526573706f6e7369626c6525323076756c6e65726162696c697479253230646973636f766572797c4f70656e253230736f757263653a3a4275696c64696e67253230616e64253230636f6e747269627574696e67)
-
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/highlights?username=RAJA-SABARINATH&theme=satan&items=Cybersecurity::Penetration%20testing%20and%20security%20research|Bug%20bounty::Responsible%20vulnerability%20discovery|Open%20source::Building%20and%20contributing" width="100%" alt="Animated cybersecurity, bug bounty, and open-source highlights" />
+</p>
 ## 👨‍💻 About Me
 
 I'm a Computer Science Engineering student building practical experience in cybersecurity, networking, Linux, and software development. I enjoy learning through hands-on labs, responsible vulnerability research, and open-source contributions.
