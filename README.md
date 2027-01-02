@@ -1,10 +1,21 @@
+
 ## Building in public
+
+## The visual system
+
+This profile combines GitSkins animated SVG visuals with my personal introduction, cybersecurity journey, projects, and open-source contributions.
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/wordmark?username=RAJA-SABARINATH&theme=satan&label=RAJA%20SABARINATH" width="100%" alt="RAJA SABARINATH GitSkins wordmark" />
 </p>
 
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/portrait?username=RAJA-SABARINATH&theme=satan" width="100%" alt="RAJA SABARINATH animated portrait" />
+</p>
+
 <div align="center">
+
+# `RAJA SABARINATH`
 
 **B.Tech CSE Student · Cybersecurity Researcher · Open-Source Contributor**
 
@@ -20,34 +31,18 @@
 
 </div>
 
+<br />
+
+---
+
 ## 👨‍💻 About Me
 
 I'm a Computer Science Engineering student building practical experience in cybersecurity, networking, Linux, and software development. I enjoy learning through hands-on labs, responsible vulnerability research, and open-source contributions.
 
 - 🎓 B.Tech Computer Science Engineering — Lendi Institute of Engineering and Technology
 - 📅 Expected graduation: 2028
-- 🔐 Focus: vulnerability assessment, web security, penetration testing, and security research
-- 🐧 Hands-on with Kali Linux and common security-testing tools
-- 💻 Programming: Python, C, Java, JavaScript, HTML, and CSS
-
-## 🧰 Tech Stack
-
-**Programming and development**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-**Security and networking**
-
-`Kali Linux` · `Nmap` · `Wireshark` · `Burp Suite` · `Metasploit` · `Snort` · `Hashcat` · `John the Ripper`
-
-`TCP/IP` · `DNS` · `DHCP` · `LAN/WAN` · `Network Scanning` · `OWASP Top 10` · `SQL Injection` · `XSS`
+- 🔐 Focus: Vulnerability Assessment, Web Security, Penetration Testing, and Security Research
+- 🐧 Hands-on experience with Kali Linux and security-testing tools
 
 ## 💼 Experience
 
@@ -72,12 +67,10 @@ I'm a Computer Science Engineering student building practical experience in cybe
 | **Network Vulnerability Scanner** | Used Nmap to inspect ports, services, and potential exposure in authorised lab environments. |
 | **Web Security Lab** | Practised SQL Injection and XSS concepts in safe training environments. |
 | **Network IDS Dashboard** | Explored intrusion-detection concepts using Snort, logs, and packet-capture data. |
-| **Spidey Cyber Bot** | Python-based Telegram bot exploring cybersecurity and OSINT functionality. |
+| **Spidey Cyber Bot** | Telegram bot exploring cybersecurity and OSINT functionality. |
 | **Risk-Based Detection System** | Explored risk scoring and security-event detection concepts. |
 
 ## 🏆 Hall of Fame
-
-The following are the organisations you identified for this section. Add the direct public Hall of Fame entry links when available so each recognition can be independently verified.
 
 - **Progress Software — Flowmon**
 - **APRA Financial — Australia**
@@ -91,38 +84,34 @@ The following are the organisations you identified for this section. Add the dir
 - Reported [Issue #1240](https://github.com/walidboulanouar/freefall/issues/1240).
 - Tested Freefall v0.2.0 and v0.3.0 and shared reproduction details with maintainers.
 - Acknowledged in the Freefall v0.3.0 release notes.
-- Repository stars update automatically:
-
-[![Freefall stars](https://img.shields.io/github/stars/walidboulanouar/freefall?style=for-the-badge&logo=github&label=Freefall%20stars)](https://github.com/walidboulanouar/freefall)
 
 ## 🥇 Highlights
 
-- **50K+** — combined community stars across projects you have contributed to (as supplied by you).
-- **TryHackMe / Hack The Box:** Top 2% ranking (as previously reported).
-- **TryHackMe:** 32 rooms completed and 30 badges (previously reported).
-- **CVE-2026-115335:** reported through Bugcrowd; your report was accepted for remediation. Researcher handle: `rajasabarinath66721`.
+- **TryHackMe / Hack The Box:** Top 2% ranking.
+- **TryHackMe:** 32 rooms completed and 30 badges.
+- **CVE-2026-115335:** Reported through Bugcrowd; report accepted for remediation.
+- **Researcher handle:** `rajasabarinath66721`
 
-## 📊 GitHub Stats
 ## 🚀 GitHub Space Shooter
 
+<p align="center">
+  <img src="space-shooter.gif" width="100%" alt="GitHub Space Shooter contribution animation" />
+</p>
+
+## 🔥 Contribution Streak
+
 <div align="center">
 
-![GitHub Space Shooter](space-shooter.gif)
+<img src="https://streak-stats.demolab.com?user=RAJA-SABARINATH&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=RAJA-SABARINATH&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
-</div>
 ## 🔭 Current Focus
 
 - Web application security and vulnerability research
 - Network and system security
-- Security automation with Python
+- Security automation
 - AI for cybersecurity
-- Java and campus placement preparation
 - Open-source contributions
 
 ## 🤝 Connect
