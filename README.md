@@ -1,9 +1,18 @@
+
 ## Building in public
 
 ## The visual system
+
+This profile features a live animated visualization of my GitHub contributions, automatically refreshed through GitHub Actions.
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/highlights?username=RAJA-SABARINATH&theme=satan&items=Cybersecurity::Penetration%20testing%20and%20security%20research|Bug%20bounty::Responsible%20vulnerability%20discovery|Open%20source::Building%20and%20contributing" width="100%" alt="Animated cybersecurity, bug bounty, and open-source highlights" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RAJA-SABARINATH/RAJA-SABARINATH/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RAJA-SABARINATH/RAJA-SABARINATH/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/RAJA-SABARINATH/RAJA-SABARINATH/output/github-contribution-grid-snake.svg" width="100%" alt="Live animated GitHub contribution graph" />
+  </picture>
 </p>
+
 ## 👨‍💻 About Me
 
 I'm a Computer Science Engineering student building practical experience in cybersecurity, networking, Linux, and software development. I enjoy learning through hands-on labs, responsible vulnerability research, and open-source contributions.
