@@ -3,14 +3,10 @@
 
 ## The visual system
 
-This profile combines GitSkins animated SVG visuals with my personal introduction, cybersecurity journey, projects, and open-source contributions.
+This profile combines GitSkins animated visuals with my cybersecurity journey, projects, and open-source contributions.
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/wordmark?username=RAJA-SABARINATH&theme=satan&label=RAJA%20SABARINATH" width="100%" alt="RAJA SABARINATH GitSkins wordmark" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/portrait?username=RAJA-SABARINATH&theme=satan" width="100%" alt="RAJA SABARINATH animated portrait" />
+  <img src="https://www.gitskins.com/api/section/highlights?username=RAJA-SABARINATH&theme=satan&items=Cybersecurity::Penetration%20testing%20and%20security%20research|Bug%20bounty::Responsible%20vulnerability%20discovery|Open%20source::Building%20and%20contributing" width="100%" alt="Cybersecurity, bug bounty, and open-source highlights" />
 </p>
 
 <div align="center">
@@ -31,8 +27,6 @@ This profile combines GitSkins animated SVG visuals with my personal introductio
 
 </div>
 
-<br />
-
 ---
 
 ## 👨‍💻 About Me
@@ -42,7 +36,27 @@ I'm a Computer Science Engineering student building practical experience in cybe
 - 🎓 B.Tech Computer Science Engineering — Lendi Institute of Engineering and Technology
 - 📅 Expected graduation: 2028
 - 🔐 Focus: Vulnerability Assessment, Web Security, Penetration Testing, and Security Research
-- 🐧 Hands-on experience with Kali Linux and security-testing tools
+- 🐧 Hands-on with Kali Linux and common security-testing tools
+- 💻 Programming: Python, C, Java, JavaScript, HTML, and CSS
+
+## 🧰 Tech Stack
+
+**Programming and development**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+**Security and networking**
+
+`Kali Linux` · `Nmap` · `Wireshark` · `Burp Suite` · `Metasploit` · `Snort` · `Hashcat` · `John the Ripper`
+
+`TCP/IP` · `DNS` · `DHCP` · `LAN/WAN` · `Network Scanning` · `OWASP Top 10` · `SQL Injection` · `XSS`
 
 ## 💼 Experience
 
@@ -67,7 +81,7 @@ I'm a Computer Science Engineering student building practical experience in cybe
 | **Network Vulnerability Scanner** | Used Nmap to inspect ports, services, and potential exposure in authorised lab environments. |
 | **Web Security Lab** | Practised SQL Injection and XSS concepts in safe training environments. |
 | **Network IDS Dashboard** | Explored intrusion-detection concepts using Snort, logs, and packet-capture data. |
-| **Spidey Cyber Bot** | Telegram bot exploring cybersecurity and OSINT functionality. |
+| **Spidey Cyber Bot** | Python-based Telegram bot exploring cybersecurity and OSINT functionality. |
 | **Risk-Based Detection System** | Explored risk scoring and security-event detection concepts. |
 
 ## 🏆 Hall of Fame
@@ -85,8 +99,11 @@ I'm a Computer Science Engineering student building practical experience in cybe
 - Tested Freefall v0.2.0 and v0.3.0 and shared reproduction details with maintainers.
 - Acknowledged in the Freefall v0.3.0 release notes.
 
+[![Freefall stars](https://img.shields.io/github/stars/walidboulanouar/freefall?style=for-the-badge&logo=github&label=Freefall%20stars)](https://github.com/walidboulanouar/freefall)
+
 ## 🥇 Highlights
 
+- **50K+** — combined community stars across projects contributed to.
 - **TryHackMe / Hack The Box:** Top 2% ranking.
 - **TryHackMe:** 32 rooms completed and 30 badges.
 - **CVE-2026-115335:** Reported through Bugcrowd; report accepted for remediation.
@@ -110,8 +127,9 @@ I'm a Computer Science Engineering student building practical experience in cybe
 
 - Web application security and vulnerability research
 - Network and system security
-- Security automation
+- Security automation with Python
 - AI for cybersecurity
+- Java and campus placement preparation
 - Open-source contributions
 
 ## 🤝 Connect
